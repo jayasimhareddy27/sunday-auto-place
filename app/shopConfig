@@ -1,0 +1,21 @@
+export const shopConfig = {
+  companyName: "Car Rehab Sundays",
+  tagline: "Honest Mechanics. Reliable Auto Repair.",
+  bannerAlert: "We work our main mechanic jobs Monday through Saturday elsewhere, but we open up here on Sundays to bring you lower rates! Please book your appointment in advance to lock in your slot.",
+  mission: "We provide straightforward car repairs and honest diagnostics for the Aurora community. No high-pressure sales pitches, no hidden fees just expert mechanics fixing your vehicle right the first time.",
+  phones: {
+    mainDesk: {
+      number: "(405) 956-9992",
+      link: "tel:4059569992",
+      label: "Main Shop Line"
+    },
+    towingBay: {
+      number: "(405) 956-9992",
+      link: "tel:4059569992",
+      label: "Emergency Hotline"
+    }
+  },
+  email: "jayasimhareddyvanga@gmail.com",
+  hours: "Sundays Only: 7:00 AM - 7:00 PM (By Appointment Only)",
+  locationTag: "Aurora, Naperville, Oswego, Montgomery, Plainfield, & Batavia"
+};
